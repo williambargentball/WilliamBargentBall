@@ -3,7 +3,7 @@
 
 A Senior Network Engineer & Architect.
 
-![GitHub Years](https://badges.pufler.dev/years/williambargentball?style=for-the-badge&color=7437D0&label=GitHub%20Years) ![Repos Badge](https://badges.pufler.dev/repos/williambargentball?style=for-the-badge&color=7437D0) ![Commits Badge](https://badges.pufler.dev/commits/monthly/williambargentball?style=for-the-badge&color=7437D0)
+![GitHub Years](https://badges.pufler.dev/years/williambargentball?style=for-the-badge&color=7437D0&label=GitHub%20Years) ![Repos Badge](https://badges.pufler.dev/repos/williambargentball?style=for-the-badge&color=7437D0&label=Public%20Repos) ![Commits Badge](https://badges.pufler.dev/commits/monthly/williambargentball?style=for-the-badge&color=7437D0)
 
 ![My Website](https://img.shields.io/badge/My-Website-6f42c1?style=for-the-badge) ![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0077B5?style=for-the-badge) ![StackOverflow](https://img.shields.io/badge/StackOverflow-Profile-E7700D?style=for-the-badge) ![WeatherBB Project](https://img.shields.io/badge/WeatherBB-Project-0A84FF?style=for-the-badge)
 
